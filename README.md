@@ -1,5 +1,8 @@
 # SchemaSieve
 
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/2ae2f852-e195-4d86-bbd1-96148c033afa" />
+
+
 SchemaSieve is a read-only CLI scanner for GitLab's GraphQL API. It introspects
 the schema, generates one minimal depth-limited query per root field, executes
 that query as seven roles (anonymous through owner), diffs the observed access
@@ -524,3 +527,7 @@ scratch.
 | `schema_parsed.json not found` | `generate`/`run` before `ingest` | Run `.venv/bin/schemasieve ingest` first |
 | `queries file not found` | `run` before `generate` | Run `.venv/bin/schemasieve generate` first |
 | Introspection refused; SDL fallback fails | GitLab introspection disabled and published SDL path moved | Update `SDL_URLS` in `schemasieve/schema.py` to the current published schema path |
+
+
+## Credits
+Nul1Ro0ts - Main Developer
