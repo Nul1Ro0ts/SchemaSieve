@@ -1,0 +1,33 @@
+gitlab:
+  endpoint: "https://gitlab.com/api/graphql"
+  fixture_project: "schemasieve-fixture/target"
+  fixture_group: "schemasieve-fixture"
+  request_timeout_s: 30
+  min_interval_ms: 150
+
+roles:
+  outsider: "${SCHEMASIEVE_TOKEN_OUTSIDER}"
+  guest: "${SCHEMASIEVE_TOKEN_GUEST}"
+  reporter: "${SCHEMASIEVE_TOKEN_REPORTER}"
+  developer: "${SCHEMASIEVE_TOKEN_DEVELOPER}"
+  maintainer: "${SCHEMASIEVE_TOKEN_MAINTAINER}"
+  owner: "${SCHEMASIEVE_TOKEN_OWNER}"
+
+fixture_ids:
+  issue_iid: 1
+  merge_request_iid: 1
+  snippet_id: 1
+  pipeline_id: 1
+  variable_key: "SCHEMASIEVE_VAR"
+  global_id: "gid://gitlab/Project/1"
+  marker: ""
+
+fixture_marker_env: "SCHEMASIEVE_FIXTURE_MARKER"
+
+querygen:
+  depth: 2
+  max_root_fields: 0
+  max_nested_fields: 8
+  arg_overrides: {}
+
+enabled_feature_flags: []
