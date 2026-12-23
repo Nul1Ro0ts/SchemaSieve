@@ -1,0 +1,41 @@
+groups:
+  public_metadata:
+    min_role: anonymous
+    fields: [project, projects, group, groups, namespace, namespaces, metadata, version]
+  internal_project_metadata:
+    min_role: outsider
+    fields: [internalProject, internalProjects, internalGroup, internalGroups]
+  confidential_issues:
+    min_role: reporter
+    fields: [Issue.confidential, Issue.title, issue, confidentialIssues]
+  ci_variables:
+    min_role: maintainer
+    sensitive: true
+    fields: [ProjectCiCdSetting.variables, CiVariable.value, ciVariables, projectVariables]
+  members:
+    min_role: maintainer
+    sensitive: true
+    fields: [Member.email, User.email, members, groupMembers, projectMembers]
+  audit_events:
+    min_role: maintainer
+    sensitive: true
+    fields: [auditEvents, groupAuditEvents, AuditEvent]
+  pipelines_jobs:
+    min_role: developer
+    fields: [Pipeline.jobs, Pipeline.job, jobs, pipeline, pipelines, ciJob]
+  packages_registry:
+    min_role: reporter
+    fields: [packages, containerRepositories, ContainerRepository, Package]
+  snippets:
+    min_role: reporter
+    fields: [snippet, snippets, Snippet.content]
+  private_snippets:
+    min_role: owner
+    sensitive: true
+    fields: [Snippet.rawContent, privateSnippet]
+
+overrides:
+  Project.visibility:
+    min_role: guest
+  Query.currentUser:
+    min_role: outsider

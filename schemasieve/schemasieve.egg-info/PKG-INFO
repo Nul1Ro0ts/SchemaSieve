@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: schemasieve
+Version: 0.1.0
+Summary: GitLab GraphQL field-level authorization leak scanner (bug-bounty research tool)
+Requires-Python: >=3.11
+Requires-Dist: httpx>=0.27
+Requires-Dist: pyyaml>=6.0
+Requires-Dist: pytest>=8.0
+Requires-Dist: pytest-httpx>=0.30
